@@ -92,3 +92,13 @@ Finished evergreen educational articles delivered for manual Medium publication.
 AI-assisted original synthetic examples, not incident reconstructions or verified production implementations.
 
 
+
+
+## November 16, 2026 — result processing and recovery controls
+
+Two finished evergreen educational source articles prepared for the separate automatic publisher on Mohammad Khezer's own @mamk13 Medium profile. Final publication and actual URL verification are owned by that publisher. No new publication URL claimed:
+
+- **A Successful Call Can Still Hand You an Unsafe Result** — [Lab37](../labs/37-returndata-copy-bound/README.md) and [Lab38](../labs/38-canonical-dynamic-abi/README.md): bounded return-data copying and a deliberately strict dynamic ABI policy.
+- **Ownership and Pause Controls Need a State Machine** — [Lab39](../labs/39-two-step-owner-handover/README.md) and [Lab40](../labs/40-pause-policy-matrix/README.md): nomination/acceptance authority and an explicit fixed-claim emergency matrix.
+
+AI-assisted text, original synthetic code and article-specific AI-generated covers. No incident reconstruction, EVM validation or production patch claimed. Prior historical manual-publication entries retain their provenance; current publisher authorization supersedes that older workflow.

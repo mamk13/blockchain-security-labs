@@ -37,3 +37,8 @@ Added six distinct educational exercises on epochs, authorization domains, callb
 Four original synthetic models, tests and educational articles prepared with AI assistance on main 8d5d02ff383742c4bb0bac11a4f5b1a3341bd155. Primary references inspected: OpenZeppelin v5.4.0 Math, Checkpoints and Governor; Solidity 0.8.30 types; ERC-5805 and ERC-6372. No upstream implementation copied. OpenZeppelin reference code is MIT-licensed (Math credits Remco Bloemen and Uniswap); ERC texts have CC0 notices. Existing repository license status is unchanged. No sole-human-authorship, incident discovery, exploit replay, compiler/VM execution or production-validation claim. Existing owner content and all previous lab sources retained.
 
 
+
+
+## November16,2026 — Labs37–40
+
+Four original AI-assisted synthetic Python exercises built on main2016e1d81fcc7e9fa037e9b628f3f621aa51e3ac. Primary references: EIP211, Solidity0.8.30 ABI specification and OpenZeppelin Contracts v5.4.0 Ownable2Step/Pausable. No upstream implementation copied; MIT/CC0 notices on references are retained as attribution, not adopted as this repository's license. Existing owner content and Labs01–36 remain unchanged. No incident reconstruction, sole-human-authorship, EVM execution, production patch or live financial testing claimed. Article files are prepared for the separate authorized Medium publisher; final publication and URL verification belong to that publisher.

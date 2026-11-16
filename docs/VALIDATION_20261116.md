@@ -1,0 +1,5 @@
+# November 16, 2026 validation
+
+Local runtime: CPython 3.12.14; standard library only. Executed four separate `python3 -m unittest -v test_model` processes in Labs 37–40. Each ran 10 tests, all exit 0:40 tests total. Reported unittest durations respectively 0.001s,0.002s,0.002s,0.009s. Lab 37 checks 324 size/cap/status combinations. Lab 38 roundtrips257 payload lengths, rejects all160 proper prefixes of a 33-byte payload encoding and checks256 invalid offsets. Lab 39 enumerates 512 three-action sequences. Lab 40 enumerates625 four-action sequences. Negative controls demonstrate late allocation, truncated parsing, immediate authority loss, an unguarded funding path and a policy-inconsistent exit block.
+
+No Solidity compiler, EVM, RPC, signature, asset transfer, actual gas benchmark or incident replay. The buffer-size fixture is not actual huge returndata. Existing36 suites were not rerun locally here; hosted CI runs are separate and must be checked at the final commit. Earlier validation records/dates are preserved.

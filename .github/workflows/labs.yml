@@ -135,3 +135,20 @@ jobs:
         working-directory: labs/36-proposal-vote-snapshot
         run: python -m unittest -v test_model
 
+
+      - name: Return-data copy bound
+        working-directory: labs/37-returndata-copy-bound
+        run: python -m unittest -v test_model
+
+      - name: Canonical dynamic ABI policy
+        working-directory: labs/38-canonical-dynamic-abi
+        run: python -m unittest -v test_model
+
+      - name: Two-step owner handover
+        working-directory: labs/39-two-step-owner-handover
+        run: python -m unittest -v test_model
+
+      - name: Pause policy matrix
+        working-directory: labs/40-pause-policy-matrix
+        run: python -m unittest -v test_model
+

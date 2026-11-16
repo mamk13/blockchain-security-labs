@@ -102,3 +102,11 @@ These two models were prepared October 26 and first published October 29; do not
 - [Closed checkpoint history](labs/35-checkpoint-history/README.md): For a closed timepoint t, lookup returns the last value whose checkpoint key is <=t, or zero before any checkpoint. Writes use a trusted nondecreasing clock, coalesce within a tick and cannot change already closed historical answers.
 - [Proposal-bound voting weights](labs/36-proposal-vote-snapshot/README.md): Every accepted vote reads the same proposal-selected historical timepoint, only after it is closed and using matching clock units. Each voter is counted once per proposal. Source/weight/tally failures leave both tally and voter markers unchanged.
 
+
+
+## Result processing and recovery controls — November16,2026
+
+- [Return-data copy bound](labs/37-returndata-copy-bound/README.md): Bound the caller-side copy before allocating the returned bytes, on both success and failure.
+- [Canonical dynamic ABI policy](labs/38-canonical-dynamic-abi/README.md): Reject truncated, overlapping-head, gapped, oversized or noncanonical input before accepting exactly one (uint256, bytes) encoding.
+- [Two-step owner handover](labs/39-two-step-owner-handover/README.md): Separate nomination from authority: only the current pending candidate can accept; replacement or cancellation invalidates the old candidate.
+- [Pause policy matrix](labs/40-pause-policy-matrix/README.md): Enforce every funding path during pause while preserving fixed-claim withdrawal under an explicitly selected escrow policy.
