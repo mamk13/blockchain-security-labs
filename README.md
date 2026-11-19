@@ -110,3 +110,11 @@ These two models were prepared October 26 and first published October 29; do not
 - [Canonical dynamic ABI policy](labs/38-canonical-dynamic-abi/README.md): Reject truncated, overlapping-head, gapped, oversized or noncanonical input before accepting exactly one (uint256, bytes) encoding.
 - [Two-step owner handover](labs/39-two-step-owner-handover/README.md): Separate nomination from authority: only the current pending candidate can accept; replacement or cancellation invalidates the old candidate.
 - [Pause policy matrix](labs/40-pause-policy-matrix/README.md): Enforce every funding path during pause while preserving fixed-claim withdrawal under an explicitly selected escrow policy.
+
+
+## Token transitions and authenticated inputs — November19,2026
+
+- [Token approval lifetime](labs/41-token-approval-lifetime/README.md)
+- [Ordered token batch accounting](labs/42-ordered-token-batch/README.md)
+- [Trusted forwarder context](labs/43-trusted-forwarder-context/README.md)
+- [Contract signature result validation](labs/44-contract-signature-result/README.md)

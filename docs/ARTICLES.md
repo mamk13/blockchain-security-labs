@@ -102,3 +102,13 @@ Two finished evergreen educational source articles prepared for the separate aut
 - **Ownership and Pause Controls Need a State Machine** — [Lab39](../labs/39-two-step-owner-handover/README.md) and [Lab40](../labs/40-pause-policy-matrix/README.md): nomination/acceptance authority and an explicit fixed-claim emergency matrix.
 
 AI-assisted text, original synthetic code and article-specific AI-generated covers. No incident reconstruction, EVM validation or production patch claimed. Prior historical manual-publication entries retain their provenance; current publisher authorization supersedes that older workflow.
+
+
+## November19,2026 — token transitions and authenticated inputs
+
+Two finished evergreen educational articles prepared for the separate automatic Medium publisher on @mamk13; no publication URL claimed:
+
+- **A Token Transfer Must Update More Than the Owner** — Labs41/42: token-specific approval lifetime, current-owner operator scope and repeated-ID ordered batch accounting.
+- **An Address in the Payload Is Not an Authenticated Sender** — Labs43/44: trusted-forwarder suffix extraction and contract-signature response interpretation.
+
+Original AI-assisted synthetic code/text and article-specific generated conceptual covers. No incident reconstruction, complete ERC implementation, cryptographic/EVM validation or production patch. Previous historical publication labels remain for provenance; publisher must reconcile current live state/backlog before scheduling.

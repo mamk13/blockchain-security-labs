@@ -42,3 +42,8 @@ Four original synthetic models, tests and educational articles prepared with AI 
 ## November16,2026 — Labs37–40
 
 Four original AI-assisted synthetic Python exercises built on main2016e1d81fcc7e9fa037e9b628f3f621aa51e3ac. Primary references: EIP211, Solidity0.8.30 ABI specification and OpenZeppelin Contracts v5.4.0 Ownable2Step/Pausable. No upstream implementation copied; MIT/CC0 notices on references are retained as attribution, not adopted as this repository's license. Existing owner content and Labs01–36 remain unchanged. No incident reconstruction, sole-human-authorship, EVM execution, production patch or live financial testing claimed. Article files are prepared for the separate authorized Medium publisher; final publication and URL verification belong to that publisher.
+
+
+## November19,2026 — Labs41–44
+
+Four original AI-assisted synthetic Python models and tests built on main c223ac542b67cb5fb643a77a22076943604ba260. References inspected: ERC721, ERC1155, ERC2771 and ERC1271 specifications (CC0 notices); no upstream implementation copied. Existing owner text and Labs01–40 sources/tests preserved. No sole-human-authorship, incident discovery, exploit replay, compiler/VM execution or live financial testing claimed. Standard-library CPython3.12.14 only. Receiver hooks, cryptography and complete standard implementations are explicitly excluded. Lab44's strict ABI-padding response policy is selected consumer policy, not a universal interoperability claim. Repository license remains unselected. Medium publisher owns final native scheduling/publication and actual URL verification.

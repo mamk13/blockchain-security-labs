@@ -152,3 +152,20 @@ jobs:
         working-directory: labs/40-pause-policy-matrix
         run: python -m unittest -v test_model
 
+
+      - name: Token approval lifetime
+        working-directory: labs/41-token-approval-lifetime
+        run: python -m unittest -v test_model
+
+      - name: Ordered token batch accounting
+        working-directory: labs/42-ordered-token-batch
+        run: python -m unittest -v test_model
+
+      - name: Trusted forwarder context
+        working-directory: labs/43-trusted-forwarder-context
+        run: python -m unittest -v test_model
+
+      - name: Contract signature result validation
+        working-directory: labs/44-contract-signature-result
+        run: python -m unittest -v test_model
+
