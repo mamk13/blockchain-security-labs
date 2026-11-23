@@ -112,3 +112,14 @@ Two finished evergreen educational articles prepared for the separate automatic 
 - **An Address in the Payload Is Not an Authenticated Sender** — Labs43/44: trusted-forwarder suffix extraction and contract-signature response interpretation.
 
 Original AI-assisted synthetic code/text and article-specific generated conceptual covers. No incident reconstruction, complete ERC implementation, cryptographic/EVM validation or production patch. Previous historical publication labels remain for provenance; publisher must reconcile current live state/backlog before scheduling.
+
+
+
+## November23,2026 — rollback boundaries and fee commitments
+
+Two finished evergreen educational articles for the separate automatic Medium publisher on @mamk13; no public URL claimed:
+
+- **A Failed Transaction Does Not Tell You What Rolled Back** — Labs45/46: authorization phase persistence and frame-scoped warm access rollback.
+- **A Fee Cap Is a Commitment, Not the Final Bill** — Labs47/48: execution settlement and independent blob-fee admission.
+
+Original AI-assisted synthetic code and text. No incident reconstruction, full client/EVM validation, signature or blob/KZG validation. Generated conceptual covers are embedded in local previews; live insertion/preview selection and native scheduling remain publisher-owned after live deduplication and oldest-first daily backlog reconciliation.

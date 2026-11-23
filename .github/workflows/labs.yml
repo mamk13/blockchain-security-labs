@@ -169,3 +169,20 @@ jobs:
         working-directory: labs/44-contract-signature-result
         run: python -m unittest -v test_model
 
+
+
+      - name: Authorization phase persistence
+        working-directory: labs/45-authorization-phase-persistence
+        run: python -m unittest -v test_model
+
+      - name: Warm access rollback
+        working-directory: labs/46-warm-access-rollback
+        run: python -m unittest -v test_model
+
+      - name: Execution fee settlement
+        working-directory: labs/47-execution-fee-settlement
+        run: python -m unittest -v test_model
+
+      - name: Blob fee admission
+        working-directory: labs/48-blob-fee-admission
+        run: python -m unittest -v test_model

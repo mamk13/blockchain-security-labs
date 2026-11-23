@@ -118,3 +118,12 @@ These two models were prepared October 26 and first published October 29; do not
 - [Ordered token batch accounting](labs/42-ordered-token-batch/README.md)
 - [Trusted forwarder context](labs/43-trusted-forwarder-context/README.md)
 - [Contract signature result validation](labs/44-contract-signature-result/README.md)
+
+
+
+## Transaction phases and fee commitments — November23,2026
+
+- [Authorization phase persistence](labs/45-authorization-phase-persistence/README.md): Execution rejection preserves processed delegation and nonce changes while discarding execution storage.
+- [Warm access rollback](labs/46-warm-access-rollback/README.md): A reverted child loses access-set additions made inside that child; the CALL target warmed in its caller remains warm unless that caller later reverts.
+- [Execution fee settlement](labs/47-execution-fee-settlement/README.md): For admitted fixtures, effective price never exceeds the cap; burned base plus producer priority equals the charged execution fee; maximum-reservation release is nonnegative.
+- [Blob fee admission](labs/48-blob-fee-admission/README.md): Admission checks both independent price caps and combined maximum commitments; actual blob charge is unchanged by execution success or failure.
