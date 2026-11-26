@@ -123,3 +123,14 @@ Two finished evergreen educational articles for the separate automatic Medium pu
 - **A Fee Cap Is a Commitment, Not the Final Bill** — Labs47/48: execution settlement and independent blob-fee admission.
 
 Original AI-assisted synthetic code and text. No incident reconstruction, full client/EVM validation, signature or blob/KZG validation. Generated conceptual covers are embedded in local previews; live insertion/preview selection and native scheduling remain publisher-owned after live deduplication and oldest-first daily backlog reconciliation.
+
+
+
+## November26,2026 — identity, capability and lifecycle
+
+Two finished educational source articles for the separate automatic Medium publisher; no publication URL claimed:
+
+- **The Account Is Real. Is It the Account You Meant?** — Labs49/50: token identity and CPI capability attenuation.
+- **A Zero Balance Does Not Mean an Empty Address** — Labs51/52: EIP-6780 deletion timing and creation occupancy/prefunding.
+
+Original AI-assisted educational models and text, not complete clients, Solana programs, incident reconstructions or production patches. Conceptual image placement verified locally; native Medium insertion, scheduling and actual URLs remain publisher-owned after live reconciliation. Preserve historical article status/provenance and owner edits.

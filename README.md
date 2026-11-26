@@ -127,3 +127,12 @@ These two models were prepared October 26 and first published October 29; do not
 - [Warm access rollback](labs/46-warm-access-rollback/README.md): A reverted child loses access-set additions made inside that child; the CALL target warmed in its caller remains warm unless that caller later reverts.
 - [Execution fee settlement](labs/47-execution-fee-settlement/README.md): For admitted fixtures, effective price never exceeds the cap; burned base plus producer priority equals the charged execution fee; maximum-reservation release is nonnegative.
 - [Blob fee admission](labs/48-blob-fee-admission/README.md): Admission checks both independent price caps and combined maximum commitments; actual blob charge is unchanged by execution success or failure.
+
+
+
+## Account capabilities and contract lifecycle — November26,2026
+
+- [Token account identity](labs/49-token-account-identity/README.md): Accept a debit only from the configured initialized token account, owned by the expected token program, with the expected mint and authority and a present authority signer.
+- [CPI capability forwarding](labs/50-cpi-capability-forwarding/README.md): Forward only the accounts and signer/writable privileges required by the selected trusted CPI, within the caller ceiling.
+- [SELFDESTRUCT lifecycle](labs/51-selfdestruct-lifecycle/README.md): Under selected EIP-6780 semantics, distinguish balance movement from deletion and defer same-transaction creation deletion until finalization.
+- [Creation occupancy and prefunding](labs/52-creation-occupancy/README.md): Admit selected creation when destination nonce is zero and code empty, independently of prefunded balance; establish nonzero nonce before constructor recursion.

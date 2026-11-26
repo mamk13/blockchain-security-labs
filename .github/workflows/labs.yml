@@ -186,3 +186,21 @@ jobs:
       - name: Blob fee admission
         working-directory: labs/48-blob-fee-admission
         run: python -m unittest -v test_model
+
+
+      - name: Token account identity
+        working-directory: labs/49-token-account-identity
+        run: python -m unittest -v test_model
+
+      - name: CPI capability forwarding
+        working-directory: labs/50-cpi-capability-forwarding
+        run: python -m unittest -v test_model
+
+      - name: SELFDESTRUCT lifecycle
+        working-directory: labs/51-selfdestruct-lifecycle
+        run: python -m unittest -v test_model
+
+      - name: Creation occupancy and prefunding
+        working-directory: labs/52-creation-occupancy
+        run: python -m unittest -v test_model
+
