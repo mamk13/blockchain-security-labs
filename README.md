@@ -136,3 +136,11 @@ These two models were prepared October 26 and first published October 29; do not
 - [CPI capability forwarding](labs/50-cpi-capability-forwarding/README.md): Forward only the accounts and signer/writable privileges required by the selected trusted CPI, within the caller ceiling.
 - [SELFDESTRUCT lifecycle](labs/51-selfdestruct-lifecycle/README.md): Under selected EIP-6780 semantics, distinguish balance movement from deletion and defer same-transaction creation deletion until finalization.
 - [Creation occupancy and prefunding](labs/52-creation-occupancy/README.md): Admit selected creation when destination nonce is zero and code empty, independently of prefunded balance; establish nonzero nonce before constructor recursion.
+
+
+## Copy semantics and deployment gates — November30,2026
+
+- [MCOPY overlap and expansion](labs/53-mcopy-overlap/README.md): Snapshot source bytes before an overlapping move; charge selected expansion before allocation; zero-length copies do not expand memory.
+- [Return-data source bounds and replacement](labs/54-returndata-source-bounds/README.md): Check the complete source interval even for zero length; a subsequent call replaces the previous return buffer.
+- [Initcode size and pre-execution metering](labs/55-initcode-metering/README.md): Reject oversized initcode in the correct selected context and charge rounded words before any constructor marker.
+- [Returned runtime-code admission](labs/56-runtime-code-admission/README.md): Validate the returned runtime bytes, their legacy-format prefix and deposit budget before publishing a code artifact.

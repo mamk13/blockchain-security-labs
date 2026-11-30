@@ -204,3 +204,19 @@ jobs:
         working-directory: labs/52-creation-occupancy
         run: python -m unittest -v test_model
 
+
+      - name: MCOPY overlap and expansion
+        working-directory: labs/53-mcopy-overlap
+        run: python -m unittest -v test_model
+
+      - name: Return-data source bounds and replacement
+        working-directory: labs/54-returndata-source-bounds
+        run: python -m unittest -v test_model
+
+      - name: Initcode size and pre-execution metering
+        working-directory: labs/55-initcode-metering
+        run: python -m unittest -v test_model
+
+      - name: Returned runtime-code admission
+        working-directory: labs/56-runtime-code-admission
+        run: python -m unittest -v test_model

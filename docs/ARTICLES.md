@@ -134,3 +134,13 @@ Two finished educational source articles for the separate automatic Medium publi
 - **A Zero Balance Does Not Mean an Empty Address** — Labs51/52: EIP-6780 deletion timing and creation occupancy/prefunding.
 
 Original AI-assisted educational models and text, not complete clients, Solana programs, incident reconstructions or production patches. Conceptual image placement verified locally; native Medium insertion, scheduling and actual URLs remain publisher-owned after live reconciliation. Preserve historical article status/provenance and owner edits.
+
+
+## November30,2026 — copy semantics and deployment gates
+
+Finished source handoffs, with local covers delivered separately. No native Medium date or publication URL claimed. The separate automatic publisher was paused November28 because its required local-browser control was unavailable; this does not remove publication authorization. Existing backlog and ambiguous submissions must be reconciled before scheduling any newer source.
+
+- **Zero Bytes Still Need the Right Boundary** — Labs53/54; overlap, memory expansion, finite return-data source ranges and buffer replacement.
+- **A Constructor Finished. Is Its Code Admissible?** — Labs55/56; independent initcode/runtime limits, rounded pre-execution words, selected legacy prefix and atomic artifact admission.
+
+These are educational Python models, not EVM conformance tests, exploit replays or deployment patches. Sources retain primary references, actual November30 tests, assumptions, attribution and AI-assistance disclosure.
