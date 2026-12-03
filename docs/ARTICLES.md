@@ -144,3 +144,13 @@ Finished source handoffs, with local covers delivered separately. No native Medi
 - **A Constructor Finished. Is Its Code Admissible?** — Labs55/56; independent initcode/runtime limits, rounded pre-execution words, selected legacy prefix and atomic artifact admission.
 
 These are educational Python models, not EVM conformance tests, exploit replays or deployment patches. Sources retain primary references, actual November30 tests, assumptions, attribution and AI-assistance disclosure.
+
+
+## December3,2026 — refund and transaction-cost boundaries
+
+Two finished evergreen source articles are delivered separately to the Medium publisher; no verified public URL:
+
+- **Refund Credit Is Not Execution Gas** — Labs57/58: signed storage-write refund deltas and aggregate settlement caps.
+- **The Set Is Unique. The Bill Is Not.** — Labs59/60: access-list occurrence accounting and selected ordinary-call calldata-floor admission.
+
+Original AI-assisted educational code/text and article-specific conceptual covers. Local embedding must be verified separately; no native Medium insertion, schedule or publication is asserted here. Publisher was recorded paused November28; editorial does not independently resume it. No current-chain fork, complete transaction estimator or exploit replay claim.

@@ -220,3 +220,20 @@ jobs:
       - name: Returned runtime-code admission
         working-directory: labs/56-runtime-code-admission
         run: python -m unittest -v test_model
+
+
+      - name: SSTORE refund transitions
+        working-directory: labs/57-sstore-refund-transitions
+        run: python -m unittest -v test_model
+
+      - name: Refund cap settlement
+        working-directory: labs/58-refund-cap-settlement
+        run: python -m unittest -v test_model
+
+      - name: Access-list occurrence accounting
+        working-directory: labs/59-access-list-occurrences
+        run: python -m unittest -v test_model
+
+      - name: Calldata floor admission
+        working-directory: labs/60-calldata-floor
+        run: python -m unittest -v test_model

@@ -144,3 +144,11 @@ These two models were prepared October 26 and first published October 29; do not
 - [Return-data source bounds and replacement](labs/54-returndata-source-bounds/README.md): Check the complete source interval even for zero length; a subsequent call replaces the previous return buffer.
 - [Initcode size and pre-execution metering](labs/55-initcode-metering/README.md): Reject oversized initcode in the correct selected context and charge rounded words before any constructor marker.
 - [Returned runtime-code admission](labs/56-runtime-code-admission/README.md): Validate the returned runtime bytes, their legacy-format prefix and deposit budget before publishing a code artifact.
+
+
+## Gas-accounting boundaries — December3,2026
+
+- [SSTORE refund transitions](labs/57-sstore-refund-transitions/README.md): Track original/current/new values and signed refund deltas for a prewarmed slot; rejection preserves the whole local fixture.
+- [Refund cap settlement](labs/58-refund-cap-settlement/README.md): Apply a selected transaction refund cap after execution; refund units cannot fund the next operation.
+- [Access-list occurrence accounting](labs/59-access-list-occurrences/README.md): Charge supplied list occurrences while warming distinct address/key pairs; deduplicating execution sets must not deduplicate the bill.
+- [Calldata floor admission](labs/60-calldata-floor/README.md): Distinguish ordinary intrinsic cost, a calldata-dependent reservation floor and post-refund selected gas usage.
