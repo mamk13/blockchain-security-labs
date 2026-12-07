@@ -1,0 +1,3 @@
+# Solution
+The negative control validates one snapshot and publishes a later read. The correction validates and publishes the same immutable bytes object. A mutation of the original bytearray does not alter it; a failing hook leaves the previous release intact.
+Taking a snapshot costs memory and does not provide production filesystem atomicity. A real release system also needs an authenticated independent expectation, suitable storage semantics and consumption of the verified object. The forged-manifest test deliberately passes: the model cannot establish the authenticity of its trust input or the safety of a compiler.

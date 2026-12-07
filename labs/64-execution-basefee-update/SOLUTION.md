@@ -1,0 +1,3 @@
+# Solution
+The three next fees are1,1,2. Below target the positive decrease can round tozero; above target a zero calculated increase is replaced by1. A signed floor expression both rounds negative changes differently and loses the upward minimum.
+Base1000 and usage11 produce1012. Multiply by the positive distance before the selected integer divisions. The exact-rational oracle independently checks2500 small fixtures. Odd limits use floor(limit/2); these artificial values are arithmetic boundary tests, not a full valid-header dataset. The activation block and fork selection require separate handling.

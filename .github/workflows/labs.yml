@@ -237,3 +237,20 @@ jobs:
       - name: Calldata floor admission
         working-directory: labs/60-calldata-floor
         run: python -m unittest -v test_model
+
+
+      - name: Build identity reachability
+        working-directory: labs/61-build-identity-reachability
+        run: python -m unittest -v test_model
+
+      - name: Artifact snapshot promotion
+        working-directory: labs/62-artifact-snapshot-promotion
+        run: python -m unittest -v test_model
+
+      - name: Blob price integer recurrence
+        working-directory: labs/63-blob-price-integer-recurrence
+        run: python -m unittest -v test_model
+
+      - name: Execution base-fee update
+        working-directory: labs/64-execution-basefee-update
+        run: python -m unittest -v test_model

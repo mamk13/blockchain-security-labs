@@ -69,3 +69,11 @@ Labs53–56 are original AI-assisted synthetic Python exercises based on EIP5656
 ## December3,2026 — Labs57–60
 
 Four original AI-assisted synthetic Python exercises built on main6c592f015ac2c7513ba795201480f332ef5dc8c0. Primary references inspected: EIP2200,2929,3529,2930,7623 (CC0 notices; no upstream implementation copied). Existing owner content and Labs01–56 sources/tests retained. Actual local runtime CPython3.12.16; existing hosted workflow remains pinned to3.12.14. No sole-human authorship, incident discovery, exploit replay, EVM/client validation, cryptography, RPC or financial transactions. Gas quantities are scoped model values rather than measured transaction costs. Existing repository license remains unselected; no tag/release. Separate Medium publisher owns native publication and actual URL verification.
+
+
+
+## December7,2026 — Labs61–64
+
+Four AI-assisted educational exercises built on main a14069a4e5828a171673f85595bb0f166006ff1f. Labs61/62 are original finite Python models informed by Klever's December4 primary report, official Cargo build-script documentation, Google Cloud service-account impersonation documentation and SLSA v1.2 artifact verification. No Rust, IAM or SLSA implementation copied. Google documentation retains CC BY4.0/Apache2.0 notices on its own prose/examples; these are linked references, not an adopted repository license. Labs63/64 implement selected algorithms derived from the CC0 EIP4844/EIP1559 reference formulas, with specification authors credited in those sources; they are not claimed as independently invented pricing algorithms. Input checks, work-limit policy, negative controls and tests are educational additions. Existing repository license remains unselected.
+
+All Labs01–60 sources/tests and existing owner text preserved apart from the narrowly verified old Medium cross-link correction and appended current status. Actual local runtime CPython3.12.16; hosted workflow remains pinned to3.12.14. No actual cloud access, credential operations, real build, signature verification, SLSA certification, EVM/client execution, on-chain transaction, incident discovery, exploit replay or production patch. Test evidence is separately dated; article final publication remains publisher-owned.

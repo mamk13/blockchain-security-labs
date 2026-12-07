@@ -49,7 +49,7 @@ These are educational models, not EVM implementations or incident replays. The f
 ## The Upgrade Path Is Part of Your Security Boundary
 
 - Preliminary review of the September 22, 2026 Neutron incident, drafted September 28.
-- Medium publication pending; no URL invented.
+- [Published Medium article](https://mamk13.medium.com/the-upgrade-path-is-part-of-your-security-boundary-19d45c9b508f). Current title, Mohammad Khezer byline, November16 publication date and public body read December7,2026; this existing publication is not a new December completion.
 - Companion: [Lab 02](../labs/02-upgrade-intent/README.md), an independent educational model of action binding and delays.
 - Payload substitution is not established as the Neutron root cause. No chain-specific patch or exploit replay is claimed.
 
@@ -154,3 +154,16 @@ Two finished evergreen source articles are delivered separately to the Medium pu
 - **The Set Is Unique. The Bill Is Not.** — Labs59/60: access-list occurrence accounting and selected ordinary-call calldata-floor admission.
 
 Original AI-assisted educational code/text and article-specific conceptual covers. Local embedding must be verified separately; no native Medium insertion, schedule or publication is asserted here. Publisher was recorded paused November28; editorial does not independently resume it. No current-chain fork, complete transaction estimator or exploit replay claim.
+
+
+
+## December7,2026 — build trust and deterministic fee updates
+
+Two finished source articles are delivered separately to the authorized Medium publisher; no new publication URL or native reservation is asserted:
+
+- **The Compiler Was the Entry Point. The Credentials Made It a Wallet Incident.** — a preliminary attributed review of Klever's December2 incident, using its December4 primary report. Companion Labs61/62 test finite identity reachability and immutable artifact promotion. They do not reconstruct the reported infrastructure or Rust payload.
+- **A Fee Quote Is Not a Price-Update Rule** — Labs63/64: the selected EIP4844 integer recurrence and ordinary post-activation EIP1559 base-fee arithmetic. Historical parameters and artificial boundary fixtures are explicit; no current-chain fee quote or client-conformance claim.
+
+Current owner coordination supersedes the older November28 pause statements: Medium publisher is enabled again as freshly read December7, after the December6 recovery. Existing Upgrade Path story19d45c9b508f and Fresh Is Not Synchronized storyc8513e30b328 are live existing items, not backlog candidates. Event-settlement draft14e07a2ffed8 is the sole saved draft reported by the December6 publisher handoff, with no verified reservation then; publisher must reread the existing editor and current queue before acting. Interactive recovery does not prove unattended availability. Local editorial browser bootstrap again failed before tab/account metadata; no Medium or LinkedIn native change was attempted here.
+
+Original AI-assisted text/code and article-specific generated conceptual covers are disclosed. Local embedding and cover inspection are documented in the editorial package; live Medium insertion/preview selection, oldest-first daily backlog scheduling and actual URLs remain owned by the separate publisher. No Rust/compiler execution, cloud experiment, exploit replay, EVM/client validation, financial transaction or sole-human authorship claimed.

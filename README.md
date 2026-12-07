@@ -152,3 +152,12 @@ These two models were prepared October 26 and first published October 29; do not
 - [Refund cap settlement](labs/58-refund-cap-settlement/README.md): Apply a selected transaction refund cap after execution; refund units cannot fund the next operation.
 - [Access-list occurrence accounting](labs/59-access-list-occurrences/README.md): Charge supplied list occurrences while warming distinct address/key pairs; deduplicating execution sets must not deduplicate the bill.
 - [Calldata floor admission](labs/60-calldata-floor/README.md): Distinguish ordinary intrinsic cost, a calldata-dependent reservation floor and post-refund selected gas usage.
+
+
+
+## Build trust and deterministic fee updates — December7,2026
+
+- [Build identity reachability](labs/61-build-identity-reachability/README.md): A build identity with no direct sensitive read can still reach one through usable delegation edges.
+- [Artifact snapshot promotion](labs/62-artifact-snapshot-promotion/README.md): The bytes promoted must be the same immutable bytes checked against an independently trusted manifest.
+- [Blob price integer recurrence](labs/63-blob-price-integer-recurrence/README.md): Compute the selected EIP4844 integer recurrence exactly or raise a model work-limit error; never substitute a real exponential or return a partial price.
+- [Execution base-fee update](labs/64-execution-basefee-update/README.md): For the selected ordinary post-activation EIP1559 update, upward change is at least1 while downward change may be0.

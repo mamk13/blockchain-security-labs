@@ -1,0 +1,3 @@
+# Solution
+The direct-only negative control admits the chain; closure rejects it with a shortest witness. Removing either sole-chain edge closes that route, but an alternate route can restore exposure. The corrected model walks all reachable identities once, so cycles terminate.
+The trade-off is conservative abstraction: edges must already encode all conditions that make delegation usable. A static graph cannot infer token scopes, deny policies, time conditions or workload identity. A missing edge can create false confidence. Isolation and a credential inventory remain separate obligations; this exercise performs neither.
