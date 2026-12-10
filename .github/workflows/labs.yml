@@ -254,3 +254,20 @@ jobs:
       - name: Execution base-fee update
         working-directory: labs/64-execution-basefee-update
         run: python -m unittest -v test_model
+
+
+      - name: Canonical RLP byte strings
+        working-directory: labs/65-canonical-rlp-bytes
+        run: python -m unittest -v test_model
+
+      - name: Typed execution-request commitments
+        working-directory: labs/66-typed-request-commitment
+        run: python -m unittest -v test_model
+
+      - name: Beacon-root timestamp identity
+        working-directory: labs/67-beacon-root-timestamp-ring
+        run: python -m unittest -v test_model
+
+      - name: Execution-history admission window
+        working-directory: labs/68-execution-history-window
+        run: python -m unittest -v test_model

@@ -167,3 +167,14 @@ Two finished source articles are delivered separately to the authorized Medium p
 Current owner coordination supersedes the older November28 pause statements: Medium publisher is enabled again as freshly read December7, after the December6 recovery. Existing Upgrade Path story19d45c9b508f and Fresh Is Not Synchronized storyc8513e30b328 are live existing items, not backlog candidates. Event-settlement draft14e07a2ffed8 is the sole saved draft reported by the December6 publisher handoff, with no verified reservation then; publisher must reread the existing editor and current queue before acting. Interactive recovery does not prove unattended availability. Local editorial browser bootstrap again failed before tab/account metadata; no Medium or LinkedIn native change was attempted here.
 
 Original AI-assisted text/code and article-specific generated conceptual covers are disclosed. Local embedding and cover inspection are documented in the editorial package; live Medium insertion/preview selection, oldest-first daily backlog scheduling and actual URLs remain owned by the separate publisher. No Rust/compiler execution, cloud experiment, exploit replay, EVM/client validation, financial transaction or sole-human authorship claimed.
+
+
+
+## December 10, 2026 — commitments and history identity
+
+Two finished illustrated educational source articles prepared for the separate personal-profile Medium publisher. Native eligibility, insertion/preview, scheduling and actual URL verification remain that publisher's responsibility; no publication URL claimed:
+
+- **A Hash Commits to Bytes. It Does Not Choose Their Meaning.** — Labs65/66: canonical scalar RLP and typed opaque request commitments. These are distinct formats, not a proposal to RLP-encode EIP7685 requests.
+- **A Ring-Buffer Position Is Not a Historical Identity** — Labs67/68: exact timestamp tags versus trusted sequential block-number admission and activation-time empty history.
+
+Original AI-assisted articles/models and inspected conceptual AI-generated covers. Python tests only; no client conformance, EVM execution, finality proof, exploit replay or deployed patch claimed. Existing live articles, owner changes, old validation dates and all prior source statuses remain preserved.

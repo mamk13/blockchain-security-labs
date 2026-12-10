@@ -161,3 +161,12 @@ These two models were prepared October 26 and first published October 29; do not
 - [Artifact snapshot promotion](labs/62-artifact-snapshot-promotion/README.md): The bytes promoted must be the same immutable bytes checked against an independently trusted manifest.
 - [Blob price integer recurrence](labs/63-blob-price-integer-recurrence/README.md): Compute the selected EIP4844 integer recurrence exactly or raise a model work-limit error; never substitute a real exponential or return a partial price.
 - [Execution base-fee update](labs/64-execution-basefee-update/README.md): For the selected ordinary post-activation EIP1559 update, upward change is at least1 while downward change may be0.
+
+
+
+## Commitments and history lookups — December 10, 2026
+
+- [Canonical RLP byte strings](labs/65-canonical-rlp-bytes/README.md)
+- [Typed execution-request commitments](labs/66-typed-request-commitment/README.md)
+- [Beacon-root timestamp identity](labs/67-beacon-root-timestamp-ring/README.md)
+- [Execution-history admission window](labs/68-execution-history-window/README.md)
