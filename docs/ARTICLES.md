@@ -178,3 +178,14 @@ Two finished illustrated educational source articles prepared for the separate p
 - **A Ring-Buffer Position Is Not a Historical Identity** — Labs67/68: exact timestamp tags versus trusted sequential block-number admission and activation-time empty history.
 
 Original AI-assisted articles/models and inspected conceptual AI-generated covers. Python tests only; no client conformance, EVM execution, finality proof, exploit replay or deployed patch claimed. Existing live articles, owner changes, old validation dates and all prior source statuses remain preserved.
+
+
+
+## December 14, 2026 — proof context and retained data
+
+Two finished illustrated source articles prepared for the separate personal-profile Medium publisher. No native Medium reservation or publication is asserted:
+
+- **A Valid Merkle Branch Can Still Answer the Wrong Question** — Labs69/70: exact branch depth and independently selected position, plus length mixing for the selected List[Bytes32, limit] schema. References are explicitly pinned to consensus-specs v1.4.0, not asserted to be the latest deployed fork.
+- **The Backup Outlived the Task. The Data Exposure Outlived the Boundary.** — attributed preliminary review of Stacked's December3–4 incident, using its December9 report with December11 correction. Labs71/72 independently illustrate record scoping before projection and expiry across known retained copies; they do not reconstruct Stacked's software or demonstrate a defect in its export logic.
+
+Original AI-assisted text/code and conceptual AI-generated covers are disclosed. Local Python tests are distinct from hosted CI. No client conformance, live data retrieval, physical erasure, exploit reproduction, production patch or sole-human authorship claimed. Current Medium publisher is paused as freshly observed December14; editorial preserves its state and source handoff. Existing live stories and the original saved event-settlement draft must be reconciled by that publisher before any native action.

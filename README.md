@@ -170,3 +170,12 @@ These two models were prepared October 26 and first published October 29; do not
 - [Typed execution-request commitments](labs/66-typed-request-commitment/README.md)
 - [Beacon-root timestamp identity](labs/67-beacon-root-timestamp-ring/README.md)
 - [Execution-history admission window](labs/68-execution-history-window/README.md)
+
+
+
+## Proof context and retained data — December 14, 2026
+
+- [SSZ branch position and depth](labs/69-ssz-branch-position/README.md)
+- [SSZ list length mixing](labs/70-ssz-list-length/README.md)
+- [Scoped record projection](labs/71-scoped-record-projection/README.md)
+- [Retained copy expiry](labs/72-retained-copy-expiry/README.md)

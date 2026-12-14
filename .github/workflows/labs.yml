@@ -271,3 +271,20 @@ jobs:
       - name: Execution-history admission window
         working-directory: labs/68-execution-history-window
         run: python -m unittest -v test_model
+
+
+      - name: SSZ branch position and depth
+        working-directory: labs/69-ssz-branch-position
+        run: python -m unittest -v test_model
+
+      - name: SSZ list length mixing
+        working-directory: labs/70-ssz-list-length
+        run: python -m unittest -v test_model
+
+      - name: Scoped record projection
+        working-directory: labs/71-scoped-record-projection
+        run: python -m unittest -v test_model
+
+      - name: Retained copy expiry
+        working-directory: labs/72-retained-copy-expiry
+        run: python -m unittest -v test_model
