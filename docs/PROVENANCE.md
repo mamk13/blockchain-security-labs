@@ -89,3 +89,9 @@ Four original AI-assisted synthetic educational Python models, tests, exercises 
 ## December 14, 2026 — Labs69–72
 
 Four original AI-assisted synthetic educational Python models, tests, exercises and solutions. Labs69/70 independently derive selected SHA256 branch and length-mixing behavior from Ethereum consensus-specs v1.4.0 SSZ documentation (Ethereum contributors, CC0); no upstream implementation copied. This pinned snapshot is not a current-fork assertion. Labs71/72 are independent defensive fixtures informed by OWASP authorization/logging guidance; the separately attributed Stacked incident report is context for the article, not implementation provenance or evidence of an export defect. All author/source links appear in the lab READMEs. No repository license selected. The chosen depth/list/page bounds are exercise policies. Trusted root/schema/context, monotonic clock, complete known inventory and truthful deletion acknowledgments are assumptions, not tested infrastructure guarantees. No real records, filesystem deletion, RPC, signatures, deployed exploit, intrusion or financial transaction. Actual local CPython3.12.16 evidence is separate from pinned CPython3.12.14 hosted CI.
+
+
+
+## December 17, 2026 — Labs73–76
+
+Original AI-assisted independent educational implementations, tests, exercises and solutions. No upstream code copied. Primary pinned references inspected: Ethereum consensus-specs v1.4.0 SSZ (CC0), Parity Technologies parity-scale-codec v3.7.5 compact.rs (Apache-2.0), Bitcoin Core v28.0 serialize.h (MIT). Authors credited and links provided in each README. Referenced licenses do not choose a license for this repository. Historical reference snapshots are deliberate, not latest-version claims. Selected vector/list caps and exact-envelope policy are explicit. No network, RPC, client conformance, Rust/C++ execution, exploit, production patch or personal discovery claimed.

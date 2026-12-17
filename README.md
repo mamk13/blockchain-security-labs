@@ -179,3 +179,12 @@ These two models were prepared October 26 and first published October 29; do not
 - [SSZ list length mixing](labs/70-ssz-list-length/README.md)
 - [Scoped record projection](labs/71-scoped-record-projection/README.md)
 - [Retained copy expiry](labs/72-retained-copy-expiry/README.md)
+
+
+
+## Typed packing and integer envelopes — December 17, 2026
+
+- [SSZ basic vector packing](labs/73-ssz-basic-vector-packing/README.md)
+- [SSZ bitlist delimiter](labs/74-ssz-bitlist-delimiter/README.md)
+- [SCALE compact u32 canonicality](labs/75-scale-compact-u32/README.md)
+- [Bitcoin CompactSize bounds](labs/76-bitcoin-compactsize/README.md)

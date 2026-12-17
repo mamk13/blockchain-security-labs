@@ -189,3 +189,14 @@ Two finished illustrated source articles prepared for the separate personal-prof
 - **The Backup Outlived the Task. The Data Exposure Outlived the Boundary.** — attributed preliminary review of Stacked's December3–4 incident, using its December9 report with December11 correction. Labs71/72 independently illustrate record scoping before projection and expiry across known retained copies; they do not reconstruct Stacked's software or demonstrate a defect in its export logic.
 
 Original AI-assisted text/code and conceptual AI-generated covers are disclosed. Local Python tests are distinct from hosted CI. No client conformance, live data retrieval, physical erasure, exploit reproduction, production patch or sole-human authorship claimed. Current Medium publisher is paused as freshly observed December14; editorial preserves its state and source handoff. Existing live stories and the original saved event-settlement draft must be reconciled by that publisher before any native action.
+
+
+
+## December 17, 2026 — typed packing and integer envelopes
+
+Two finished source articles for the separate Medium publisher; no native publication or reservation asserted:
+
+- **The Serialized Bytes Are Not Always the Hash Input** — Labs73/74: basic uint16 vector packing and the distinction between bitlist framing and root input. Explicitly pinned SSZ v1.4.0 snapshot; not a current-fork certification.
+- **Compact Is a Name, Not a Wire Format** — Labs75/76: selected SCALE Compact<u32> and Bitcoin CompactSize canonical widths, prefix consumption and separate resource admission. No Bitcoin transaction or Polkadot runtime validation.
+
+AI assistance and conceptual cover generation are disclosed. Local Python tests and hosted CI are separate evidence. Publisher must inspect actual Published/Drafts/Scheduled and owner changes before any native action. Existing live stories and original event-settlement editor remain protected against duplicates.

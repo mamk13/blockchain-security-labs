@@ -288,3 +288,20 @@ jobs:
       - name: Retained copy expiry
         working-directory: labs/72-retained-copy-expiry
         run: python -m unittest -v test_model
+
+
+      - name: SSZ basic vector packing
+        working-directory: labs/73-ssz-basic-vector-packing
+        run: python -m unittest -v test_model
+
+      - name: SSZ bitlist delimiter
+        working-directory: labs/74-ssz-bitlist-delimiter
+        run: python -m unittest -v test_model
+
+      - name: SCALE compact u32 canonicality
+        working-directory: labs/75-scale-compact-u32
+        run: python -m unittest -v test_model
+
+      - name: Bitcoin CompactSize bounds
+        working-directory: labs/76-bitcoin-compactsize
+        run: python -m unittest -v test_model
